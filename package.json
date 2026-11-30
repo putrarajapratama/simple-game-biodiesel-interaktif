@@ -1,0 +1,18 @@
+{
+  "name": "biodiesel-lab-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Game web interaktif pixel-art pembuatan biodiesel dari awal memakai APD hingga uji lab.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.1"
+  }
+}
